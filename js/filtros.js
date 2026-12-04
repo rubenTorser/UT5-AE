@@ -6,6 +6,7 @@
  * marca el botón activo y llama a actualizarContador().
  */
 //Manuel
+//prueba
 function crearFiltros() {
   const filtros = document.getElementById("filtros");
   // ...
