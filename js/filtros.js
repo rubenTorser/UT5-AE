@@ -5,6 +5,7 @@
  * Al pulsar, oculta o muestra las tarjetas con la clase "oculto",
  * marca el botón activo y llama a actualizarContador().
  */
+//Manuel
 function crearFiltros() {
   const filtros = document.getElementById("filtros");
   // ...
