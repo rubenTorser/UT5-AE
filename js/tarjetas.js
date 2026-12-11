@@ -10,5 +10,5 @@
  */
 function pintarTarjetas(lista) {
   const contenedor = document.getElementById("catalogo");
-  // ...
+  
 }
