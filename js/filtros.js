@@ -5,8 +5,7 @@
  * Al pulsar, oculta o muestra las tarjetas con la clase "oculto",
  * marca el botón activo y llama a actualizarContador().
  */
-//Manuel
-//prueba
+// Esta es una prueba pa ver si se hace commit  a mi rama
 function crearFiltros() {
   const filtros = document.getElementById("filtros");
   // ...
