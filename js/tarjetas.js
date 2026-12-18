@@ -10,5 +10,16 @@
  */
 function pintarTarjetas(lista) {
   const contenedor = document.getElementById("catalogo");
-  
+  for (const elemento of lista) {
+    const tarjeta = document.createElement("article");
+    tarjeta.classList.add("tarjeta");
+    tarjeta.dataset.id = elemento.id;
+    tarjeta.dataset.nombre = elemento.nombre;
+    tarjeta.dataset.categoria = elemento.categoria;
+    tarjeta.dataset.valor = elemento.valor;
+
+    
+    contenedor.appendChild(tarjeta);
+  }
+  actualizarContador();
 }
